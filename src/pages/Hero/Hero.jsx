@@ -44,7 +44,7 @@ const Hero = () => {
       <div className="hero-content">
         <div className="hero-badge">
           <span className="badge-pulse"></span>
-          LASC 2025 — Competição Nacional
+          IREC 2027 — Competição Internacional
         </div>
         
         <h1 className="hero-title">

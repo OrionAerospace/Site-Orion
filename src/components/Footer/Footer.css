@@ -100,7 +100,14 @@
     color: #5a7299;
     line-height: 1.65;
     margin: 0;
-    
+}
+
+.brand-address {
+    font-size: 13px;
+    color: #5a7299;
+    line-height: 1.55;
+    font-style: normal;
+    margin: -8px 0 0;
 }
 
 .footer-contact-col {
@@ -281,6 +288,10 @@
 
     .brand-desc {
         font-size: 0.9rem;
+    }
+
+    .brand-address {
+        font-size: 0.8rem;
     }
 
     .footer-nav a {

@@ -20,6 +20,11 @@ export default function Footer() {
               <div><h3 className="brand-name">Orion Aerospace Design</h3><p className="brand-institution">UTFPR — Ponta Grossa</p></div>
             </div>
             <p className="brand-desc">Transformando conhecimento em tecnologia aeroespacial através da pesquisa, inovação e projetos desenvolvidos por estudantes da UTFPR-PG.</p>
+            <address className="brand-address">
+              Av. Monteiro Lobato, s/n - Km 04 - Jardim Carvalho<br />
+              Ponta Grossa - PR, 84017-220<br />
+              CNPJ: 51.410.356/0001-34
+            </address>
           </div>
 
           <div className="footer-divider-v" aria-hidden="true" />
