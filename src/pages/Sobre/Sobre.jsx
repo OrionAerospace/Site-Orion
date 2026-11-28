@@ -58,7 +58,7 @@ astrobiologia e ações educacionais de extensão.</p>
 
 
           <div className="sobre-imagem">
-            <img src={foguete} alt="Foguete Orion" />
+            <img src={foguete} alt="Foguete Orion" loading="lazy" decoding="async" />
           </div>
         </div>
 
