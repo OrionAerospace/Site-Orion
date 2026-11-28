@@ -1,4 +1,4 @@
-import {useState, useEffect} from 'react';
+import { useEffect, useState } from 'react';
 import './Hero.css';
 import orionBg1 from '../../assets/orion-bg-1.jpg';
 import orionBg2 from '../../assets/orion-bg-2.jpg';
@@ -19,8 +19,10 @@ const Hero = () => {
   const [currentBg, setCurrentBg] = useState(0);
 
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+
     const interval = setInterval(() => {
-      setCurrentBg((prev) => (prev+1) % backgroundImages.length);
+      setCurrentBg((previous) => (previous + 1) % backgroundImages.length);
     }, 7500);
 
     return () => clearInterval(interval);
@@ -28,19 +30,16 @@ const Hero = () => {
 
   return (
     <section id="hero" className="hero">
-      {/*backgrounds com transição*/}
       {backgroundImages.map((img, index) => (
         <div
-        key={img}
-        className={`hero-bg ${index === currentBg? 'active' : ''}`}
-        style={{backgroundImage: `url(${img})` }} 
+          key={img}
+          className={`hero-bg ${index === currentBg ? 'active' : ''}`}
+          style={{ backgroundImage: `url(${img})` }}
+          aria-hidden="true"
         />
       ))}
 
-        <div className="hero-overlay"></div>
-      
-      {/* Container para a animação de partículas que está no script.js */}
-      <div className="hero-particles" id="heroParticles"></div>
+      <div className="hero-overlay" aria-hidden="true"></div>
       
       <div className="hero-content">
         <div className="hero-badge">
@@ -85,7 +84,7 @@ comunidade.
           <StatItem number="5" label="Áreas técnicas" />
           <div className="stat-divider"></div>
           
-          <StatItem number="4" label="Competições" />
+          <StatItem number="5" label="Competições" />
           <div className="stat-divider"></div>
           
           <StatItem number="3" label="Foguetes lançados" />

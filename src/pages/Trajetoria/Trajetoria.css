@@ -47,6 +47,15 @@
     animation: fadeInUp 0.4s ease-out;
 }
 
+.trajetoria-mascote img,
+.trajetoria-foto img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+}
+
 /* Placeholder reutilizável — substituir por <img> quando as fotos existirem */
 .image-placeholder {
     display: flex;
@@ -81,7 +90,7 @@
 }
 
 .timeline-card-highlight {
-    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(14, 165, 233, 0.08));
+    background: linear-gradient(135deg, rgba(10, 36, 113, 0.94), rgba(6, 22, 81, 0.94));
     border-color: var(--border-hover);
 }
 
@@ -171,8 +180,8 @@
     }
 
     .timeline-card p {
-        font-size: 1rem;
-        line-height: 1.7;
+        font-size: 0.9rem;
+        line-height: 1.6;
     }
 }
 
@@ -217,13 +226,13 @@
     }
 
     .timeline-card h3 {
-        font-size: 1.15rem;
+        font-size: 1.08rem;
         margin: 0 20px 12px;
     }
 
     .timeline-card p {
-        font-size: 0.94rem;
-        line-height: 1.65;
+        font-size: 0.88rem;
+        line-height: 1.55;
         margin: 0;
         padding: 0 20px 24px;
     }

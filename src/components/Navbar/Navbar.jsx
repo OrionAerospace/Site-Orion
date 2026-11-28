@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import './Navbar.css';
 import logoOrion from '../../assets/logo.png';
 
@@ -22,14 +22,25 @@ export default function Navbar() {
     };
   }, [menuAberto]);
 
+  useEffect(() => {
+    if (!menuAberto) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') fecharMenu();
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [menuAberto]);
+
   return (
     <nav id="navbar">
-      { }
       <button
         className={`hamburger-btn ${menuAberto ? 'active' : ''}`}
-        onClick={() => setMenuAberto(!menuAberto)}
-        aria-label="Abrir menu"
+        onClick={() => setMenuAberto((previous) => !previous)}
+        aria-label={menuAberto ? 'Fechar menu' : 'Abrir menu'}
         aria-expanded={menuAberto}
+        aria-controls="primary-navigation"
       >
         <span></span>
         <span></span>
@@ -41,13 +52,13 @@ export default function Navbar() {
         <span>ORION</span>
       </div>
 
-      { }
       <div
         className={`navbar-overlay ${menuAberto ? 'active' : ''}`}
         onClick={fecharMenu}
+        aria-hidden="true"
       ></div>
 
-      <ul className={`navbar-links ${menuAberto ? 'active' : ''}`}>
+      <ul id="primary-navigation" className={`navbar-links ${menuAberto ? 'active' : ''}`}>
         {LINKS.map((link, index) => (
           <li
             key={link.href}

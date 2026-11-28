@@ -1,11 +1,6 @@
-:root {
---main-title-size: 1.4rem;
-}
-
 .areas {
   background-color: var(--bg-primary);
   position: relative;
-  overflow: hidden;
 }
 
 .areas-tabs {
@@ -14,11 +9,6 @@
   justify-content: center;
   flex-wrap: wrap;
   margin-bottom: 48px;
-}
-
-.section-desc{
-  font-size: var(--main-title-size);
-  
 }
 
 .area-tab {
@@ -31,7 +21,7 @@
   border-radius: var(--radius-md);
   color: var(--text-secondary);
   font-family: var(--font-body);
-  font-size: var(--main-title-size);
+  font-size: 0.95rem;
   font-weight: 500;
   cursor: pointer;
   transition: color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
@@ -67,19 +57,19 @@
 }
 
 .area-info h3 {
-  font-size: var(--main-title-size);
+  font-size: 1.4rem;
   margin-bottom: 16px;
 }
 
 .area-info p {
   color: var(--text-secondary);
-  font-size: var(--main-title-size);
+  font-size: 1rem;
   margin-bottom: 24px;
-  line-height: 1.8;
+  line-height: 1.7;
 }
 
 .area-info h4 {
-  font-size: var(--font-size-base);
+  font-size: 0.82rem;
   color: var(--accent-primary);
   margin-bottom: 16px;
   text-transform: uppercase;
@@ -91,15 +81,15 @@
   list-style: none;
   padding: 0;
   margin: 0;
-  font-size: var(--main-title-size);
+  font-size: 1rem;
 }
 
 .area-list li {
-  padding: 0px;
-  padding-left: 24px;
+  padding: 10px 0 10px 24px;
   position: relative;
   color: var(--text-secondary);
-  font-size: var(--main-title-size);
+  font-size: 1rem;
+  line-height: 1.5;
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -127,15 +117,6 @@
   align-self: center;
 }
 
-.area-icon-placeholder {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 5rem;
-}
-
 .area-image {
   position: absolute;
   inset: 0;
@@ -144,7 +125,7 @@
   object-fit: cover;
   object-position: center;
   opacity: 0;
-  transition: opacity 0.8s ease-in-out;
+  transition: opacity 0.35s ease-in-out;
 }
 
 .area-image.active {
@@ -162,11 +143,20 @@
 }
 
 .area-image-dot {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
   width: 6px;
   height: 6px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.45);
   transition: background 0.3s, transform 0.3s;
+}
+
+.area-image-dot:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
 }
 
 .area-image-dot.active {
@@ -224,7 +214,7 @@
   }
 
   .area-info p {
-    font-size: 0.95rem;
+    font-size: 0.88rem;
     margin-bottom: 16px;
   }
 
@@ -234,12 +224,8 @@
   }
 
   .area-list li {
-    font-size: 0.95rem;
-    padding: 0px 0;
-    padding-left: 20px;
+    font-size: 0.88rem;
+    padding: 8px 0 8px 20px;
   }
 
-  .section-desc {
-    font-size: 1rem;
-  }
 }
